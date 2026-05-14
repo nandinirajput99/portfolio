@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Form</title>
+</head>
+<body>
+
+    <h1>HTML Form Elements Guide</h1>
+    <p>This is a complete HTML form using only pure HTML and &lt;br&gt; tags for spacing.</p>
+
+    <form action="/submit" method="POST">
+        
+        <fieldset>
+            <legend>Account Information</legend>
+            
+            <label for="user">Username:</label><br>
+            <input type="text" id="user" name="user" placeholder="Enter username" required maxlength="15"><br><br>
+
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass" placeholder="Enter password" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="email@example.com"><br><br>
+
+            <label for="sid">Secret ID (Readonly):</label><br>
+            <input type="text" id="sid" name="sid" value="ID-9988" readonly><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="age">Age (Number):</label><br>
+            <input type="number" id="age" name="age" min="1" max="120" placeholder="20"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" id="sports" name="interest" value="sports">
+            <label for="sports">Sports</label><br>
+            <input type="checkbox" id="music" name="interest" value="music">
+            <label for="music">Music</label><br><br>
+
+            <label for="city">Select City:</label><br>
+            <select id="city" name="city">
+                <option value="newyork">New York</option>
+                <option value="london">London</option>
+                <option value="tokyo">Tokyo</option>
+            </select><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Dates and Times</legend>
+
+            <label for="date">Select Date:</label><br>
+            <input type="date" id="date" name="date"><br><br>
+
+            <label for="time">Select Time:</label><br>
+            <input type="time" id="time" name="time"><br><br>
+
+            <label for="dt">Date and Time:</label><br>
+            <input type="datetime-local" id="dt" name="dt"><br><br>
+
+            <label for="month">Select Month:</label><br>
+            <input type="month" id="month" name="month"><br><br>
+
+            <label for="week">Select Week:</label><br>
+            <input type="week" id="week" name="week"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Advanced Inputs</legend>
+
+            <label for="file">File Upload:</label><br>
+            <input type="file" id="file" name="file"><br><br>
+
+            <label for="color">Color Picker:</label><br>
+            <input type="color" id="color" name="color"><br><br>
+
+            <label for="range">Range Slider:</label><br>
+            <input type="range" id="range" name="range" min="0" max="100"><br><br>
+
+            <label for="search">Search:</label><br>
+            <input type="search" id="search" name="search" placeholder="Search..."><br><br>
+
+            <label for="url">URL:</label><br>
+            <input type="url" id="url" name="url" placeholder="https://example.com"><br><br>
+
+            <label for="tel">Telephone:</label><br>
+            <input type="tel" id="tel" name="tel" placeholder="123-456-7890"><br><br>
+
+            <label>Disabled Input:</label><br>
+            <input type="text" value="Cannot edit this" disabled><br><br>
+
+            <input type="hidden" name="form_id" value="887766">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Feedback</legend>
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write something..."></textarea><br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        <input type="button" value="Normal Button">
+
+    </form>
+
+</body>
+</html>
